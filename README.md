@@ -1,2 +1,2 @@
-📌 [@zxenotrophic](https://www.pinterest.com/pin/360006563998874444/)
-![image alt](https://github.com/H41ko0/H41ko0/blob/b574f49286bedbe360d541f1e01bab04f4304167/descarga%20(1).jpg)
+📌 [@barankabb](https://www.pinterest.com/barankabb/)
+![image alt](https://github.com/H41ko0/H41ko0/blob/32c03f9138f1880cdca59ffbc794052752457c20/bad%20things.jpeg)
