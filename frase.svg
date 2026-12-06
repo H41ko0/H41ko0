@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 60" width="100%" height="auto">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F862A1" />
+      <stop offset="100%" stop-color="#FDDBBF" />
+    </linearGradient>
+  </defs>
+  <style>
+    .text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      fill: url(#grad);
+    }
+  </style>
+  <text x="0" y="40" class="text">Because i love you, or i loved before, but now i hate you.</text>
+</svg>
