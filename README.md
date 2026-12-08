@@ -8,8 +8,8 @@
 ─────────────────────────────────────────────────────────────────────────────── ⟡ ˙🌱 ̟
 <p align="center">
   <a href="https://www.pinterest.com/barankabb/">
-    <img src="https://github.com/H41ko0/H41ko0/blob/32c03f9138f1880cdca59ffbc794052752457c20/bad%20things.jpeg" alt="image alt" />
+    <img src="https://github.com/H41ko0/H41ko0/blob/94a378e189e2e8ea0ec2b5d3b3029d1713f7b6b9/ART%20credits_%20Doono7_7%20on%20Pinterest!.jpg" alt="image alt" />
   </a>
 </p>
 
-still in process. ok? ok..
+still in process. ok? ok.. im so lazy to decorate properly... alr
