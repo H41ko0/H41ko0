@@ -16,13 +16,11 @@ still in process. ok? ok.. im so lazy to decorate properly... alr
 <table align="center">
   <tr>
     <td align="center" valign="middle">
-      <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31nifmvp4dccm7t2s4ivr6ljaouy&redirect=true">
-        <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31nifmvp4dccm7t2s4ivr6ljaouy&cover_image=true&theme=novatorem&show_offline=true&background_color=ea5783&interchange=false&profanity=false&hide_remaster=false&bar_color=e66ba0&bar_color_cover=false" alt="spotify-github-profile" />
-      </a>
+      <img src="https://lanyard.cnrad.dev/api/1194392799139868702" alt="Discord Presence" />
     </td>
     <td align="center" valign="middle">
       <img src="ivandeer.gif" alt="ivandeer" width="160" />
     </td>
   </tr>
 </table>
-the music doesnt show = an AD is bothering
+No music attached to profile = probably offtab or AD
