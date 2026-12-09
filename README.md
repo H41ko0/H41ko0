@@ -11,7 +11,6 @@
   </a>
 </p>
 <p align="center">・・・・・━━━</p>
-still in process. ok? ok.. im so lazy to decorate properly... alr
 
 <table align="center">
   <tr>
