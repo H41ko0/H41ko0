@@ -25,3 +25,4 @@ still in process. ok? ok.. im so lazy to decorate properly... alr
     </td>
   </tr>
 </table>
+the music doesnt show = an AD is bothering
