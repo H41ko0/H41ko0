@@ -16,7 +16,9 @@ still in process. ok? ok.. im so lazy to decorate properly... alr
 <table align="center">
   <tr>
     <td align="center" valign="middle">
-      <img src="https://lanyard.cnrad.dev/api/1194392799139868702" alt="Discord Presence" />
+      <a href="https://discord.com/users/1194392799139868702">
+        <img src="https://lanyard.cnrad.dev/api/1194392799139868702" alt="Discord Presence" />
+      </a>
     </td>
     <td align="center" valign="middle">
       <img src="ivandeer.gif" alt="ivandeer" width="160" />
