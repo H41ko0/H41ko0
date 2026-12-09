@@ -12,3 +12,5 @@
 </p>
 
 still in process. ok? ok.. im so lazy to decorate properly... alr
+
+<img src="https://raw.githubusercontent.com/H41ko0/H41ko0/main/ivandeer.gif" alt="ivandeer" width="300" />
