@@ -25,3 +25,9 @@
   </tr>
 </table>
 No music attached to profile = probably offtab or AD
+<p align="center">˙ . ꒷ 🍙 . 𖦹˙— 🐈‍⬛</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1&pause=9999999&color=FF8FA1&center=true&vCenter=true&width=78&height=18&lines=Check+my" alt="Check my" valign="middle" />
+  <a href="https://pronouns.cc/@gotpwnedlolz">pronouns.cc</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1&pause=9999999&color=FF8FA1&center=true&vCenter=true&width=112&height=18&lines=for+more+info" alt="for more info" valign="middle" />
+</p>
